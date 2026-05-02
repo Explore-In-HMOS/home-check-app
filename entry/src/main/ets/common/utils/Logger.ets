@@ -7,7 +7,6 @@ class Logger {
   private prefix: string;
   private format: string = '%{public}s, %{public}s';
 
-
   constructor(prefix: string = '', domain: number = 0xFF00) {
     this.prefix = prefix;
     this.domain = domain;

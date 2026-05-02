@@ -17,7 +17,6 @@ export class CommonConstants {
       ${CommonConstants.C_IS_CRITICAL} INTEGER DEFAULT 0
     );`;
 
-
   static readonly SQL_CREATE_INDEX_CRITICAL =
     `CREATE INDEX IF NOT EXISTS idx_items_is_critical
      ON ${CommonConstants.T_ITEMS}(${CommonConstants.C_IS_CRITICAL});`;
@@ -36,7 +35,6 @@ export class CommonConstants {
     ${CommonConstants.C_ID} ASC;
 `;
 
-
   static readonly EMPTY_STRING = '';
   static readonly PROGRESS_MAX = 100;
   static readonly PROGRESS_STEP = 20;
@@ -47,4 +45,6 @@ export class CommonConstants {
   static readonly NUMBER_500 = 500;
 
   static readonly INIT_NAME = 'New item';
+
+  static readonly BUILTIN_ITEMS = ['keys', 'wallet', 'phone', 'charger', 'stove', 'lights'];
 }
